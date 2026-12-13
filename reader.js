@@ -41,6 +41,8 @@
     }
   };
   const small = matchMedia("(max-width:820px)");
+  const firstId = questions[0].id, lastId = questions[questions.length - 1].id;
+  $("question-range").textContent = `第 ${firstId}–${lastId} 題`;
   const byId = new Map(questions.map(q => [q.id, q]));
   const favorites = new Set([].concat(store.get("saved", [])).filter(n => byId.has(n)));
   const unassigned = "未填";
@@ -106,7 +108,7 @@
     $("no-results").hidden = !!rows.length;
     const noSaved = savedOnly && !favorites.size;
     $("no-results").querySelector("h2").textContent = noSaved ? "還沒有收藏的條文" : "查無符合的條文";
-    $("no-results").querySelector("p").textContent = noSaved ? "開啟條文後，點選書籤即可收藏到這部裝置。" : "請確認題號在 21 到 238 之間，或調整關鍵字及篩選條件。";
+    $("no-results").querySelector("p").textContent = noSaved ? "開啟條文後，點選書籤即可收藏到這部裝置。" : `請確認題號在 ${firstId} 到 ${lastId} 之間，或調整關鍵字及篩選條件。`;
     $("counter").textContent = rows.length+" 題";
     $("favorites").setAttribute("aria-pressed",savedOnly);
     $("fav-count").textContent = favorites.size;
