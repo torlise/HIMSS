@@ -1,5 +1,7 @@
 # HIMSS EMRAM 條文查詢
 
+[開啟條文查詢](https://torlise.github.io/HIMSS/) · [第 25 題顧問回覆](https://torlise.github.io/HIMSS/#q=25) · [第 105 題建議 Comment](https://torlise.github.io/HIMSS/#q=105&tab=comment)
+
 可在手機與電腦使用的靜態閱讀頁，收錄第 21 至 238 題，共 218 題。支援題號、關鍵字、主責單位、有顧問回覆、個人收藏等查詢。選取題目後可切換「條文對照」及「建議 Comment」，亦可匯出篩選範圍內的草稿為 CSV。
 
 - 使用第 16–238 題頁籤於 2026-12-13 的資料快照，未與試算表即時同步。僅使用 A、B、C、D、G、K 欄。
